@@ -3,20 +3,11 @@ on:
  push:
    branches:
      - main
-     - test
 jobs:
   job1:
    runs-on: ubuntu-latest
    steps:
-     - name: run if main branch push
-       if: github.ref=='refs/heads/main' 
+     - name: if branch main push
+       if: github.ref=='main/heads/refs'
        run: echo "this is main"
      
- 
-
-
-  
-    
- 
-  
-  
