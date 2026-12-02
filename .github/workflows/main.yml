@@ -3,11 +3,13 @@ on:
  push:
    branches:
      - main
+     - test
+     - dev
+     - uat
 jobs:
   job1:
    runs-on: ubuntu-latest
    steps:
-     - name: if branch main push
-       if: github.ref=='main/heads/refs'
-       run: echo "this is main"
-     
+     - name: except dev
+       if: github.ref!='dev'
+       run: echo "exept dev run all brances"
